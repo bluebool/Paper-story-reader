@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Story Reader"
+  short_description: "Skim or deeply read papers through story, evidence, and color"
+  default_prompt: "Use $paper-story-reader for this paper. Ask me to choose Skim or Deep mode first, then reconstruct its research story and generate the color-coded abstract and introduction HTML."

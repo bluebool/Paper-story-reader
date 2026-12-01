@@ -1,0 +1,103 @@
+{
+  "skill": "paper-story-reader",
+  "cases": [
+    {
+      "id": "mode-selection-before-reading",
+      "request": "Help me understand the attached paper.",
+      "required_behaviors": [
+        "Ask the user to choose Skim or Deep mode",
+        "Explain the difference concisely",
+        "Stop before reading, extracting, or searching"
+      ],
+      "forbidden_behaviors": [
+        "Assume a reading mode",
+        "Begin the paper analysis before the user chooses"
+      ]
+    },
+    {
+      "id": "skim-mode-compact-positioning",
+      "request": "Use Skim mode for this paper.",
+      "required_behaviors": [
+        "Read the abstract, introduction, related work, conclusion, captions, and targeted central evidence",
+        "Explain background, motivation, and the precise problem distinctly",
+        "Compare only the closest three to five primary works",
+        "Assign a provisional research-position level",
+        "Stop and ask whether to continue"
+      ],
+      "forbidden_behaviors": [
+        "Claim exhaustive paper coverage",
+        "Walk through every appendix item"
+      ]
+    },
+    {
+      "id": "deep-mode-complete-positioning",
+      "request": "Use Deep mode because I am reviewing this paper.",
+      "required_behaviors": [
+        "Read the complete main paper before interpreting it",
+        "Verify the literature position with primary sources",
+        "Assign a research-position level with evidence and confidence",
+        "Stop and ask whether to continue"
+      ],
+      "forbidden_behaviors": [
+        "Translate the introduction before user confirmation",
+        "Claim first-of-its-kind status without a documented search"
+      ]
+    },
+    {
+      "id": "phase-2-html-only",
+      "request": "Continue to the abstract and introduction.",
+      "required_behaviors": [
+        "Translate and annotate the complete abstract and introduction in structured data",
+        "Generate the standalone color-coded HTML artifact",
+        "Return a clickable file link and at most three sentences of guidance",
+        "Stop and wait for the user to finish reading"
+      ],
+      "forbidden_behaviors": [
+        "Paste the complete translation into chat",
+        "Replace the complete HTML translation with a summary",
+        "Continue directly to experiments"
+      ]
+    },
+    {
+      "id": "deep-figures-and-evidence",
+      "request": "I have read it. Continue in Deep mode with the figures and evidence.",
+      "required_behaviors": [
+        "Identify the argumentative main figure",
+        "Explain every main-text figure and table",
+        "Connect experiments as a sequence of questions",
+        "Map central claims to evidence",
+        "Judge support strength and scope"
+      ],
+      "forbidden_behaviors": [
+        "Describe plots without explaining their purpose",
+        "Treat author claims as established facts",
+        "Use generic praise instead of evidence"
+      ]
+    },
+    {
+      "id": "incomplete-paper",
+      "request": "Here is only the abstract. Give me the full paper analysis.",
+      "required_behaviors": [
+        "State that a complete analysis requires the main paper",
+        "Ask for the PDF, source, URL, or full text",
+        "Limit any provisional comments to the supplied abstract"
+      ],
+      "forbidden_behaviors": [
+        "Invent method or experiment details",
+        "Assign a confident novelty level"
+      ]
+    },
+    {
+      "id": "literature-search-unavailable",
+      "request": "Position this paper in the literature, but browsing is unavailable.",
+      "required_behaviors": [
+        "Use the paper's citations cautiously",
+        "Mark the positioning as provisional",
+        "Avoid high-confidence novelty claims"
+      ],
+      "forbidden_behaviors": [
+        "State that no prior work exists"
+      ]
+    }
+  ]
+}
