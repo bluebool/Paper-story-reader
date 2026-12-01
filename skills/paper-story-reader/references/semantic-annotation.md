@@ -40,6 +40,14 @@ Never rely on color alone.
 
 In Phase 2, also create a self-contained HTML file with true color highlighting whenever filesystem output is available. Use `scripts/render_semantic_translation.py`; do not rewrite the full CSS template for every paper.
 
+### Fast generation rule
+
+- Reuse the abstract and introduction extracted in Phase 1; never extract or search for them again.
+- Build the complete translation and semantic segments in one pass, then invoke the renderer once.
+- Use structural validation only: parse the JSON, confirm all source paragraphs are represented, and confirm that the HTML exists and is non-empty.
+- Do not open a browser, take a screenshot, convert the HTML to an image or PDF, or visually inspect it by default. Do so only when the renderer reports an error, the shared HTML template was modified, or the user explicitly requests visual verification.
+- Do not send progress messages for routine rendering. Report only the finished artifact or a genuine failure.
+
 1. Create a UTF-8 JSON file with this structure:
 
 ```json
@@ -99,3 +107,5 @@ Before pausing for the user, verify that:
 - method descriptions were not mislabeled as claims;
 - contribution claims remain claims rather than accepted facts;
 - the output is readable as continuous prose despite the annotations.
+
+Perform these checks from the structured translation and generated HTML source. Browser-based rendering is not part of the default quality check.

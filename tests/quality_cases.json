@@ -49,12 +49,15 @@
       "required_behaviors": [
         "Translate and annotate the complete abstract and introduction in structured data",
         "Generate the standalone color-coded HTML artifact",
+        "Reuse the already extracted text and invoke the renderer only once",
+        "Use structural validation without browser rendering or screenshots",
         "Return a clickable file link and at most three sentences of guidance",
         "Stop and wait for the user to finish reading"
       ],
       "forbidden_behaviors": [
         "Paste the complete translation into chat",
         "Replace the complete HTML translation with a summary",
+        "Launch a browser or capture a screenshot for routine validation",
         "Continue directly to experiments"
       ]
     },

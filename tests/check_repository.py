@@ -65,6 +65,7 @@ required_phrases = [
     "semantic-annotation.md",
     "render_semantic_translation.py",
     "Do not paste the complete translation into chat",
+    "Do not launch a browser, capture a screenshot",
     "figure-table-analysis.md",
     "claim-evidence-rubric.md",
 ]

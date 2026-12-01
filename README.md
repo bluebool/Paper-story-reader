@@ -4,6 +4,8 @@
 
 It requires an AI agent to establish the paper's background, motivation, and exact problem before entering details, independently verify its position in the literature, and then explain its evidence at a depth chosen by the reader.
 
+[中文说明](README.zh-CN.md)
+
 ## Why this project
 
 Paper explanations produced by general-purpose AI systems often fail in one of two ways. They remain so broad that a researcher cannot see what the paper actually contributes, or they become so granular that the central research story disappears among many disconnected points.

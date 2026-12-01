@@ -84,6 +84,16 @@ Read [references/semantic-annotation.md](references/semantic-annotation.md) and 
 - method;
 - claim.
 
+Use the fast HTML path by default:
+
+1. Reuse the abstract and introduction text already extracted during paper preparation; do not reread the paper or repeat literature search.
+2. Translate and annotate all source paragraphs in one structured pass.
+3. Run `scripts/render_semantic_translation.py` once.
+4. Validate only that the JSON parses, the expected sections and paragraphs are present, and the HTML file is non-empty.
+5. Do not launch a browser, capture a screenshot, render the HTML to an image, or perform visual inspection unless the renderer fails, the HTML template itself was edited, or the user explicitly requests visual verification.
+
+Do not narrate routine rendering or validation steps unless they fail.
+
 Do not paste the complete translation into chat in either mode. Chat renderers may strip CSS, and duplicating the artifact wastes tokens. Put the complete annotated translation, textual category labels, paragraph-role notes, and argument skeleton in the HTML artifact.
 
 Create a self-contained, genuinely color-coded HTML reading artifact whenever filesystem output is available. Follow the JSON schema and artifact workflow in [references/semantic-annotation.md](references/semantic-annotation.md), then run [scripts/render_semantic_translation.py](scripts/render_semantic_translation.py). Name the output `<paper-slug>-abstract-introduction.html` and return a clickable local-file link. In chat, provide only the link, a short reading guide of at most three sentences, and the continuation checkpoint. If no file artifact can be created, explain the limitation instead of silently dumping the complete translation into chat.
