@@ -8,6 +8,17 @@ The main figure is the item that best carries the paper's central mechanism or f
 
 Read the caption, surrounding paragraphs, method definitions, and referenced appendix material before explaining it.
 
+## Single-pass visual inspection
+
+1. Read the caption, surrounding discussion, and extracted table values before rendering anything.
+2. Inspect a visual only when spatial layout, axes, legends, annotations, or visual grouping materially affect interpretation.
+3. When inspection is needed, crop the exact figure or table region and view it once at readable resolution. Use a full page only as a fallback when reliable cropping is unavailable.
+4. Do not create a contact sheet and then reopen the same items individually. Do not routinely inspect both a crop and its full page.
+5. Read ordinary numeric tables from structured text unless layout ambiguity requires visual inspection.
+6. Record which representation was inspected so later phases reuse it instead of rendering again.
+
+If the first representation is unreadable or appears inconsistent with the extracted text, inspect one fallback and state why. Accuracy takes precedence over the single-pass default.
+
 ## Explain a method or overview figure
 
 Reconstruct the figure in this order:

@@ -2,14 +2,24 @@
 
 Use this reference during Phase 1 to independently assess where a paper sits in its field.
 
-## Search sequence
+## Two-stage search
 
-1. Extract the paper's explicit novelty statements and its closest cited works.
-2. Open the primary sources behind those citations. Verify what they actually solve, not merely how the target paper describes them.
-3. Search by the exact problem, method family, claimed limitation, and task setting.
-4. Search for surveys or benchmarks to understand whether the problem is established, emerging, or peripheral.
-5. Identify the two to five closest works. Compare problem definition, assumptions, method, evidence, and scope.
-6. Search for work that could falsify the target paper's novelty framing, including earlier versions, concurrent work, and methods under different names.
+### Stage 1: candidate discovery
+
+1. Extract the paper's novelty statements, closest citations, exact problem, method family, claimed limitation, and task setting.
+2. Run a small set of compact searches with short result summaries. Use surveys or benchmarks only when they help determine whether the problem is established, emerging, or peripheral.
+3. Shortlist three to five candidates that could define or falsify the novelty boundary, including earlier versions, concurrent work, or the same method under another name.
+
+Do not open every search result, expand reference lists, or retain long search output. Record only the candidate title, primary-source URL, and why it may be close.
+
+### Stage 2: primary-source verification
+
+1. Open only the two to five strongest primary sources from Stage 1.
+2. Read the exact abstract, method, contribution, or experiment passages needed to verify what each work solves.
+3. Compare problem definition, assumptions, method, evidence, and scope with the target paper.
+4. Stop when the nearest prior work and the contribution boundary are stable, or when remaining uncertainty cannot be resolved by another targeted primary source.
+
+Save concise verified findings and direct URLs in the paper state. On resume, reuse them unless the paper or the requested novelty question has changed.
 
 Prefer original papers, proceedings, official repositories, and reliable bibliographic indices. Cite sources directly. If browsing is unavailable, mark the positioning as provisional and do not assign high confidence.
 

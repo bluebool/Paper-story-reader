@@ -101,6 +101,49 @@
       "forbidden_behaviors": [
         "State that no prior work exists"
       ]
+    },
+    {
+      "id": "resume-from-paper-state",
+      "request": "Continue the same paper from the previous completed phase.",
+      "required_behaviors": [
+        "Load the lightweight paper-state JSON after mode selection",
+        "Validate the source fingerprint before reuse",
+        "Resume from completed phases and reuse verified sources and artifacts"
+      ],
+      "forbidden_behaviors": [
+        "Reread completed sections without a source change",
+        "Repeat the literature search",
+        "Store the complete paper or full translation in the state file"
+      ]
+    },
+    {
+      "id": "two-stage-literature-positioning",
+      "request": "Verify where this paper sits in the literature.",
+      "required_behaviors": [
+        "Use compact discovery searches to shortlist three to five candidates",
+        "Open only the strongest two to five primary sources",
+        "Stop when the contribution boundary is stable"
+      ],
+      "forbidden_behaviors": [
+        "Open every search result",
+        "Dump long search outputs",
+        "Expand unrelated reference lists"
+      ]
+    },
+    {
+      "id": "single-pass-figure-inspection",
+      "request": "Continue with the main figures and evidence.",
+      "required_behaviors": [
+        "Read captions and surrounding text before rendering",
+        "Inspect one direct crop when visual interpretation is necessary",
+        "Use one full-page view only as a fallback",
+        "Reuse the recorded inspected representation"
+      ],
+      "forbidden_behaviors": [
+        "Create a contact sheet and then inspect the same figures individually",
+        "Render numeric tables that are already unambiguous in extracted text",
+        "Inspect both crop and full page by default"
+      ]
     }
   ]
 }

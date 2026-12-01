@@ -68,10 +68,24 @@ required_phrases = [
     "Do not launch a browser, capture a screenshot",
     "figure-table-analysis.md",
     "claim-evidence-rubric.md",
+    "paper-state.json",
+    "source fingerprint",
+    "two-stage search",
+    "Do not create a contact sheet",
 ]
 for phrase in required_phrases:
     if phrase not in skill:
         fail(f"SKILL.md is missing required workflow text: {phrase}")
+
+literature = (SKILL_DIR / "references" / "literature-positioning.md").read_text(encoding="utf-8")
+for phrase in ["Stage 1: candidate discovery", "Stage 2: primary-source verification", "short result summaries"]:
+    if phrase not in literature:
+        fail(f"literature-positioning.md is missing token-efficient search guidance: {phrase}")
+
+figures = (SKILL_DIR / "references" / "figure-table-analysis.md").read_text(encoding="utf-8")
+for phrase in ["Single-pass visual inspection", "Do not create a contact sheet", "crop the exact figure"]:
+    if phrase not in figures:
+        fail(f"figure-table-analysis.md is missing single-pass inspection guidance: {phrase}")
 
 agent_config = (SKILL_DIR / "agents" / "openai.yaml").read_text(encoding="utf-8")
 if "$paper-story-reader" not in agent_config:
